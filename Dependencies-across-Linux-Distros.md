@@ -1,0 +1,7 @@
+| |Arch|Debian|Fedora|openSUSE|
+|-|-|-|-|-|
+|luajit|Offical package [luajit](https://archlinux.org/packages/extra/x86_64/luajit/): Lua5.2 compat not open.<br>There is [one](https://aur.archlinux.org/packages/luajit-2.1-lua52-git) in AUR but outdated|Offical package [luajit](https://packages.debian.org/bookworm/luajit): Lua5.2 compat not open.|Yes, [luajit-devel](https://packages.fedoraproject.org/pkgs/luajit/luajit-devel/)|TODO|
+|wxWidgets|Yes, [wxwidgets-gtk3](https://archlinux.org/packages/extra/x86_64/wxwidgets-gtk3/)|Yes, libwxbase3.2-1 libwxgtk-gl3.2-1 libwxgtk3.2-1<br> libwxgtk3.2-dev wx-common wx3.2-headers wx3.2-i18n<br>But on Ubuntu 22.04: use [packages](https://docs.codelite.org/wxWidgets/repo32/) from CodeLite|Yes, [wxGTK-devel](https://packages.fedoraproject.org/pkgs/wxGTK/wxGTK-devel/)|TODO|
+|AviSynth+|Yes, [avisynthplus](https://archlinux.org/packages/extra/x86_64/avisynthplus/)|No|No|TODO|
+|FFmpeg|Yes|Yes, libavcodec-dev libavdevice-dev libavfilter-dev<br>libavformat-dev libavutil-dev libpostproc-dev<br>libswresample-dev libswscale-dev |Yes, [ffmpeg-free-devel](ffmpeg-free-devel)|TODO|
+|ffms2|[ffms2](https://archlinux.org/packages/extra/x86_64/ffms2/), outdated|[libffms2-5](https://packages.debian.org/bookworm/libffms2-5), newer but still outdated|No|TODO|
