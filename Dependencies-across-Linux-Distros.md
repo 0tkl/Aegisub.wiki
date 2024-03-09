@@ -8,6 +8,7 @@
 
 | |openSUSE|
 |-|-|
+|Boost|Yes, libboost_chrono1_84_0-devel libboost_headers1_84_0-devel libboost_filesystem1_84_0-devel libboost_locale1_84_0-devel libboost_regex1_84_0-devel libboost_program_options1_84_0-devel|
 |luajit 2.1.ROLLING|?, [luajit-devel](https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/repo/oss/x86_64/luajit-devel-5.1.2.1.0+git.1707061634.0d313b2-1.1.x86_64.rpm)|
 |wxWidgets 3.2|Yes [wxGTK3-3_2-devel](https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/repo/oss/x86_64/wxGTK3-3_2-devel-3.2.4-3.2.x86_64.rpm)<br>but "wxGTK3-3_2" in leap is actually 3.1|
 |AviSynth+|No|No|
